@@ -4,8 +4,17 @@ MyVille est un service web permettant aux utilisateurs de proposer des aménagem
 
 # Architecture de MyVille
 
-Notre application repose principalement sur les technologie suivantes :
-* Architecture REST
+Notre application repose principalement sur les technologies suivantes :
+
+ Pour la partie Front :
+
 * Langage Javascript, HTML/LESS
 * Framework AngularJS
-* Base de données MongoDB. 
+* Protocoles HTTP pour la liaison avec le back
+
+ Pour la partie Back :
+
+* Architecture REST
+* NodeJS
+* Modèle MVC
+* Base de données MongoDB
