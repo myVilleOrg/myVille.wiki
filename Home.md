@@ -22,4 +22,9 @@ Pour la partie backend :
 * Base de données MongoDB
 
 [Pour plus d'information](https://github.com/myVilleOrg/myVille/wiki/Architecture)
-    
+
+# Configuration
+[Pour plus d'information](https://github.com/myVilleOrg/myVille/wiki/Configuration)
+
+# Utilisation
+[Pour plus d'information](https://github.com/myVilleOrg/myVille/wiki/Utilisation-de-myVille)
