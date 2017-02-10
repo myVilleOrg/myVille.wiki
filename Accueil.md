@@ -12,7 +12,7 @@ Pour la partie frontend :
 
 * Langage Javascript, HTML/LESS
 * Framework AngularJS
-* Protocoles HTTP pour la liaison avec le back
+* Protocoles HTTP pour la liaison avec le backend
 
 Pour la partie backend :
 
@@ -21,5 +21,5 @@ Pour la partie backend :
 * Modèle MVC
 * Base de données MongoDB
 
-
+[Pour plus d'information](https://github.com/myVilleOrg/myVille/wiki/Architecture)
     
