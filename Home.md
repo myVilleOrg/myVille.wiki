@@ -20,3 +20,7 @@ Pour la partie Back :
 * NodeJS
 * Modèle MVC
 * Base de données MongoDB
+
+# Utilisation de MyVille
+
+myVille vous permet de créer un compte pour utiliser le service ou de l'utiliser en mode non connecté. En mode non conencté vous pouvez visualiser sur la carte les différents aménagements public et effectuer une recherche.   
