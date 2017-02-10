@@ -6,6 +6,6 @@ MyVille est un service web permettant aux utilisateurs de proposer des aménagem
 
 Notre application repose principalement sur les technologie suivantes :
 * Architecture REST
-* Code Javascript, HTML/LESS
-* Framework AngularJS.
+* Langage Javascript, HTML/LESS
+* Framework AngularJS
 * Base de données MongoDB. 
