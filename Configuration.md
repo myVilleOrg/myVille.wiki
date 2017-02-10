@@ -30,7 +30,7 @@ development: {
 ```
 
 # Frontend
-Il y a également des paramètres à modifier en fonction de ce que le veux :
+Il y a également des paramètres à modifier en fonction de ce que je veux :
 * Modifier l'application Facebook/Google pour la connexion
 ```js
 /*Dans le fichier app/scripts/app.js*/
